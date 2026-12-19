@@ -4,7 +4,7 @@
 
 Name:		libcli
 Version:	1.10.7
-Release:	1
+Release:	2
 Summary:	A shared library for a Cisco-like cli
 Group:		System/Libraries
 License:	LGPLv2+
